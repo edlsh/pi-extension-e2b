@@ -35,16 +35,16 @@
 		"extensions": ["./index.ts"]
 	},
 	"dependencies": {
-		"e2b": "^2.31.0"
+		"e2b": "^2.68.0"
 	},
 	"peerDependencies": {
 		"@earendil-works/pi-coding-agent": ">=0.80.0",
 		"typebox": "*"
 	},
 	"devDependencies": {
-		"@earendil-works/pi-coding-agent": "^0.80.0",
-		"@types/node": "^20.19.0",
-		"typebox": "^1.1.38",
-		"typescript": "^5.8.3"
+		"@earendil-works/pi-coding-agent": "^0.80.10",
+		"@types/node": "^20.19.43",
+		"typebox": "^1.4.12",
+		"typescript": "^5.9.3"
 	}
 }

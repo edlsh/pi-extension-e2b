@@ -2,3 +2,16 @@ allowBuilds:
   '@google/genai': set this to true or false
   protobufjs: set this to true or false
 minimumReleaseAge: 10080
+# Security fixes and minimatch's required matcher. All age out by 2027-01-03.
+minimumReleaseAgeExclude:
+  - minimatch@11.0.25
+  - '@isaacs/nonrecursive-glob-match@1.1.13'
+  - tar@8.2.2
+overrides:
+  '@earendil-works/pi-coding-agent>glob': 14.0.9
+  '@earendil-works/pi-coding-agent>semver': 7.8.6
+  '@earendil-works/pi-coding-agent>minimatch': 11.0.25
+  'glob@14.0.9>minimatch': 11.0.25
+  'e2b>tar': 8.2.2
+  'cross-spawn@7.0.6': 7.1.2
+  'undici@8.5.0': 8.14.1
